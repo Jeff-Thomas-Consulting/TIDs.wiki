@@ -1,7 +1,9 @@
 ## Description / Request:
 Good morning, Jeff!
+
  
 Can you please release the below orders for invoicing, please?
+
  
 <img width="904" height="144" alt="image" src="https://github.com/user-attachments/assets/68f568b8-9206-4beb-b5fe-d31fe9106178" />
 
