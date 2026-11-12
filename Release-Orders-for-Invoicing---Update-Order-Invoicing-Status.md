@@ -25,6 +25,12 @@ Change COORD# = to the correct order number.
 
 SQL
 
+`USE [QS36F]
+GO
 
+UPDATE [dbo].[MCONTNS]
+   SET [CORDYI] = 'S'
+ WHERE COORD# = 269630 and CORDYI <> 'I'
+GO`
 
 
