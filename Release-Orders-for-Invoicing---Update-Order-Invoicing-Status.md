@@ -9,9 +9,9 @@ Thank you,
 
  
 ## Solution / Result:
-Connect to the SQL Server (Raptor3) and copy the code below.
-Use the following SQL Code to update the orders from ready to ship to shipped.
-Change COORD# = to the correct order number.
+* Connect to the SQL Server (Raptor3) and copy the code below.
+* Use the following SQL Code to update the orders from ready to ship to shipped.
+* Change COORD# = to the correct order number.
 
 
 `USE [QS36F]`
